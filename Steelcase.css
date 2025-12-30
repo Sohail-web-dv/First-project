@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    position: sticky;
+    top: 0px;
+    z-index: 999;
+}
+.navbar{
+    width: 100%;
+    height: 90px;
+    padding: 0 50px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-links-logo{
+display: none;
+font-size: 30px;
+}
+@media screen and (max-width:768px){
+    .nav-links{
+        display: none;
+    }
+    .logo img{
+        background-color: none;
+        height: 85px;
+        width: 130px;
+    }
+    .nav-links-logo{
+        display: block;
+        transform: rotate(90deg);
+        position: absolute;
+        top: 20px;
+        right: 15px;
+    }
+    
+    .button{
+        display: none;
+    }
+    .footer-list h4{
+        font-size: 15px;
+    }
+    .footer-list ul li{
+        font-size: 12px;
+    }
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+    padding-left: 30px;
+    font-size: 20px;
+}
+.menu{
+     width: 70px;
+     text-align: center;
+     height: auto;
+     position: relative;
+     display: inline-block;
+     cursor: pointer;
+}
+.menu .button{
+     border-radius: 10px;
+     padding: 8px 10px;
+     color: white;
+     background-color: black;
+}
+.list{
+     display: none;
+     position: absolute;
+     background: white;
+     min-width: 130px;
+     box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+     border-radius: 5px;
+     flex-direction: column;
+}
+.list a{
+            text-decoration: none;
+            color: black;
+            display: block;
+            padding: 10px;
+}
+.menu:hover .list{
+            display: block;
+}
+.banner{
+            display: flex;
+            flex-direction: row;
+            gap: 50px;
+            padding: 10px 40px;
+            /* justify-content: space-around; */
+}
+.banner .img1 img{
+          border-radius: 20px;
+}
+.banner .img2 img{
+          border-radius: 20px;
+}
+.navigation-links{
+     width: 100px;
+     height: 350px;
+     padding: 20px 5px;
+     display: flex;
+     flex-direction: column;
+     gap: 50px;
+     text-align: center;
+     background-color: gray;
+}  
+.navigation-links a{
+    text-decoration: none;
+    color: black;
+    background-color: yellow;
+    font-size: 15px;
+}
+.navigation-links a:hover{
+    color: white;
+    background-color: black;
+    border-radius: 10px;
+    transition: 0.5s ease;
+    transform:translateZ(-7px);
+}
+.brand-btn:hover{
+    background-color: black;
+    color: white;
+} */
+/* HEADER-END */
+/* title-start */
+#title .title-c{
+    width: 100%;
+    margin-top: 20px;
+   text-align: center;
+   
+}
+#title .title-c p{
+    text-align: center;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+}
+/* title-end */
+/* CARD-START */
+ #cards-sec{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 40px;
+
+}
+ .card-1{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+    
+}
+.card-1 img{
+    border-radius: 20px;
+}
+.card-btn1{
+    width: 140px;
+    padding: 8px 12px;
+    outline: none;
+    border-radius: 8px;
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    background-color: goldenrod;
+    color: white;
+    border: none;
+}
+.card-1 P:hover{
+    color: blue;
+    cursor: pointer;
+}
+/* CARD-END */
+.para{
+    margin-top: 20px;
+    padding: 25px 0px;
+    text-align: center;
+}
+/* FOOTER-START */
+.footer{
+    width: 100%;
+    height: 360px;
+    margin-top: 20px;
+    background-color: rgba(130, 123, 123, 0.979);
+    color: lightgray;
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    padding-top: 20px;
+}
+.footer-list ul li{
+    list-style: none;
+}
+/* .footer-list{
+    display: block;
+    align-items: start;
+    text-align: start;
+} */
+ .footer-list{
+    position: relative;
+    font-family: "Times New Roman", Times, Baskerville, Georgia, serif;
+        line-height: 30px;
+
+ }
+ .footer-list h4{
+    position: absolute;
+    color: black;
+    left: 30px;
+ }
+ .footer-list ul{
+    position: absolute;
+    top: 40px;
+ }
+ .footer-list ul a{
+    text-decoration: none;
+    color: black;
+}
+ * a:hover{
+    color: blue;
+}
+.footer-list a:hover{
+    color: blue;
+}

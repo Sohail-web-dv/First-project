@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="compare.css">
+<title>Compare Page</title>
+</head>
+<body>
+    <header>
+      <!-- navbar-start -->
+        <div class="navbar">
+            <div class="logo">
+                <img src="assets/Images/NAV-LOGO.png" alt="" width="140px" height="80px">
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="Products.html">Products</a>
+                <a  href="index.html">Brands</a>
+                <a href="Home.html">Contact</a>
+            </div>
+            <div class="nav-links-logo"><span>|||</span></div>
+            <div class="menu">
+        <div class="button">Menu</div>
+        <div class="list">
+            <a href="Leo.html">LEO</a>
+            <a href="Steelcase.html">Steelcase</a>
+            <a href="IKEA.HTML">IKEA</a>
+        </div>
+    </div>
+        </div>
+        <!-- navbar-end -->
+        </header>
+        <hr>
+<h1 class="display-5 my-5 text-center">Compare Page</h1>
+<hr>
+<div class="containe">
+    <div class="col-md-9 mx-auto">
+<table class="table">
+   <tr class="bg-light">
+    <th>Select Product</th>
+        <th width="300px">
+            <select class="form-control" id="select1" onchange="item1(this.value)">
+                <option value="0">..Select Anyone..</option>
+            </select>
+        </th>
+        <th width="300px">
+            <select class="form-control" id="select2" onchange="item2(this.value)">
+                <option value="0">..Select Anyone..</option>
+            </select>
+        </th>
+   </tr>
+   <tr>
+    <th>Product image</th>
+    <td>
+        <img src="assets/Images/No_Image_Available.jpg" alt="" id="img1">
+    </td>
+    <td>
+        <img src="assets/Images/No_Image_Available.jpg" alt="" id="img2">
+    </td>
+   </tr>
+   <tr>
+    <th>Price</th>
+    <td id="price1">N/A</td>
+    <td id="price2">N/A</td>
+   </tr>
+   <tr>
+    <th>Description</th>
+    <td id="desc1">N/A</td>
+    <td id="desc2">N/A</td>
+   </tr>
+   <tr>
+    <th>Brand</th>
+    <td id="brand1">N/A</td>
+    <td id="brand2">N/A</td>
+   </tr>
+</table>
+    </div>
+</div>
+<!-- footer-start -->
+ <section id="Footer">
+     <div class="footer-list">
+      <h4>PRODUCTS</h4>
+      <ul>
+        <a href="#"><li>CHAIRS</li></a>
+        <a href=""><li>OFFICE FURNITURE</li></a>
+        <a href="#"><li>HOME OFFICE SERIES</li></a>
+        <a href="#"><li>TABLES</li></a>
+        <a href="#"><li>SOFAS</li></a>
+      </ul>
+     </div>
+     <div class="footer-list">
+    <h4>INFORMATION</h4>
+      <ul>
+        <a href="#"><li>CORPORATE</li></a>
+        <a href="#"><li>TRACK ORDER</li></a>
+        <a href="#"><li>CAREERS</li></a>
+        <a href="#"><li>BLOG</li></a>
+        <a href="#"><li>FAQs</li></a>
+        <a href="#"><li>PRIVACY POLICY</li></a>
+        <a href="#"><li>QULAITY POLICY</li></a>
+      </ul>
+     </div>
+     <div class="footer-list">
+     <h4>CONTACT US</h4>
+      <ul>
+        <a href="#"><li>ABOUT US</li></a>
+        <a href="#"><li>STORE LOCATOR</li></a>
+        <a href="#"><li>CONTACT US</li></a>
+      </ul>
+     </div>
+     <div class="footer-list">
+     <h4>FOLLOW US</h4>
+      <ul>
+        <a href="#"><li>CHAIRS</li></a>
+        <a href="#"><li>OFFICE FURNITURE</li></a>
+        <a href="#"><li>HOME OFFICE SERIES</li></a>
+        <a href="#"><li>TABLES</li></a>
+        <a href="#"><li>SOFAS</li></a>
+      </ul>
+     </div>
+ </section>
+ <!-- footer-end -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+<script src="data.js"></script>
+<script>
+
+for (var i = 1; i < data.length; i++) {
+    document.getElementById("select1").innerHTML += `
+        <option value="${i}">${data[i].title}</option>
+    `;
+    document.getElementById("select2").innerHTML += `
+        <option value="${i}">${data[i].title}</option>
+    `;
+}
+
+function item1(a) {
+    var select2 = document.getElementById("select2").value;
+
+    if (a != select2) {
+        document.getElementById("img1").src = data[a].image;
+        document.getElementById("price1").innerHTML = data[a].price;
+        document.getElementById("desc1").innerHTML = data[a].description;
+        document.getElementById("brand1").innerHTML = data[a].brand;
+    } else {
+        document.getElementById("select1").selectedIndex = 0;
+        document.getElementById("img1").src = "";
+        document.getElementById("price1").innerHTML = "N/A";
+        document.getElementById("desc1").innerHTML = "N/A";
+        document.getElementById("brand1").innerHTML = "N/A";
+    }
+}
+
+function item2(a) {
+    var select1 = document.getElementById("select1").value;
+
+    if (a != select1) {
+        document.getElementById("img2").src = data[a].image;
+        document.getElementById("price2").innerHTML = data[a].price;
+        document.getElementById("desc2").innerHTML = data[a].description;
+        document.getElementById("brand2").innerHTML = data[a].brand;
+    } else {
+        document.getElementById("select2").selectedIndex = 0;
+        document.getElementById("img2").src = "";
+        document.getElementById("price2").innerHTML = "N/A";
+        document.getElementById("desc2").innerHTML = "N/A";
+        document.getElementById("brand2").innerHTML = "N/A";
+    }
+}
+
+</script>
+</html>
